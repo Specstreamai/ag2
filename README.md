@@ -470,6 +470,7 @@ AG2 supports more advanced concepts to help you build your AI agent workflows. Y
 - [Telemetry](https://docs.ag2.ai/docs/user-guide/telemetry/)
 - [Evaluation](https://docs.ag2.ai/docs/user-guide/evaluation/evaluation/)
 - [Testing](https://docs.ag2.ai/docs/user-guide/testing/)
+- [SpecStream](https://specstream.ai/data) : Live web data engine offering cited web search, clean URL extraction, and 20.45M+ structured CSV datasets across 121 families via REST API and MCP.
 
 ## Code style and linting
 
